@@ -1,0 +1,16 @@
+{% extends "booknest/base.html" %}
+
+{% block content %}
+<h2>Bem-vindo ao BookNest!</h2>
+
+<p style="font-size: 18px;">
+    Organize, consulte e gerencie livros, usuários e empréstimos
+    com simplicidade e eficiência.
+</p>
+
+<p style="font-size: 17px; margin-top: 10px;">
+    Use o menu acima para navegar pelo sistema.
+</p>
+
+<a href="{% url 'logout' %}">Sair</a>
+{% endblock %}

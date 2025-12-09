@@ -1,0 +1,19 @@
+{% extends "booknest/base.html" %}
+
+{% block content %}
+<h2>Empréstimos</h2>
+
+{% if emprestimos %}
+<ul>
+    {% for e in emprestimos %}
+        <li>
+            <strong>{{ e.livro }}</strong> — {{ e.usuario }}
+            <br>
+            <span>📅 {{ e.data_emprestimo }}</span>
+        </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Nenhum empréstimo registrado.</p>
+{% endif %}
+{% endblock %}

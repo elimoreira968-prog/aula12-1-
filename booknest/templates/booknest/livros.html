@@ -1,0 +1,20 @@
+{% extends "booknest/base.html" %}
+
+{% block content %}
+<h2>Lista de Livros</h2>
+
+{% if livros %}
+<ul>
+    {% for livro in livros %}
+        <li>
+            <strong>{{ livro.titulo }}</strong> — {{ livro.autor }} ({{ livro.ano }})
+            {% if not livro.disponivel %}
+                <span style="color: red; font-weight:bold;"> — Indisponível</span>
+            {% endif %}
+        </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Nenhum livro cadastrado.</p>
+{% endif %}
+{% endblock %}

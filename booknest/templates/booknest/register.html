@@ -1,0 +1,13 @@
+<!-- html -->
+<!-- FILE: templates/booknest/register.html -->
+{% extends "booknest/base.html" %}
+
+{% block content %}
+<h2>Registrar</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Registrar</button>
+</form>
+<p>Já tem conta? <a href="{% url 'login' %}">Login</a></p>
+{% endblock %}

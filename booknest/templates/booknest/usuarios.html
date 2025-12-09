@@ -1,0 +1,17 @@
+{% extends "booknest/base.html" %}
+
+{% block content %}
+<h2>Lista de Usuários</h2>
+
+{% if usuarios %}
+<ul>
+    {% for usuario in usuarios %}
+        <li>
+            <strong>{{ usuario.nome }}</strong> — {{ usuario.email }}
+        </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Nenhum usuário encontrado.</p>
+{% endif %}
+{% endblock %}
