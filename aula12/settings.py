@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-yf&+a)d@y3gg5(h9kbbow9-ms+euke67os@7o0cx^!&iv_n@rz'
 DEBUG = True
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["aula12-1.onrender.com", "localhost", "127.0.0.1"]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
